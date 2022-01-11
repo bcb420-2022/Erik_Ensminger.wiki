@@ -1,5 +1,7 @@
 Erik's Wiki Page for BCB420 
 
+__TOC__
+
 ==Introduction==
 
 <b> Erik Ensminger </b>
