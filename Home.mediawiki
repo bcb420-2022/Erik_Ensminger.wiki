@@ -14,5 +14,5 @@ About ...
 
 ----
 
-==Course Related Pages==
-
+==Journal==
+* [[User:Erik Ensminger/Setting up the Wiki| #1 - Setting up the Wiki]]
