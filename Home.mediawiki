@@ -17,4 +17,4 @@ About ...
 ----
 
 ==Journal==
-#
+# [http://www.example.org/ hello]
