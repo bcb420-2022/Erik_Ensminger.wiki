@@ -17,4 +17,4 @@ About ...
 ----
 
 ==Journal==
-# [http://www.example.org/ hello]
+# [https://github.com/bcb420-2022/Erik_Ensminger/wiki/J1:-Account-Setup J1: Account Setup]
