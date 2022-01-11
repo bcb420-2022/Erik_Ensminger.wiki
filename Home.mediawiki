@@ -16,4 +16,4 @@ About ...
 ----
 
 ==Course Related Pages==
-* [[User:Erik_Ensminger/Journal|Journal]]
+* [[Erik_Ensminger:/Journal|Journal]]
