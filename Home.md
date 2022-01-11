@@ -1,7 +1,7 @@
 Erik's Wiki Page for BCB420 
 
 
-==  Introduction ==
+==Introduction==
 <b> Erik Ensminger </b>
 
 <b> My degree: </b> Bioinformatics Specialist and Major in Cell & Molecular Biology
