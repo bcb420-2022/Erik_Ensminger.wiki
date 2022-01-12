@@ -1,12 +1,21 @@
 == Objective ==
 Setting up my github account, being added to the BCB420 github page, creating my wiki page, creating first journal entry 
 
-Started: 2022-01-10
-Completed: TBD
-Estimated time: 2h 
-Actual time: TBD
+Started: 2022-01-10 <br />
+Completed: TBD <br />
+Estimated time: 2 hr <br />
+Actual time: TBD <br />
 
 == Procedure ==
+
+; Access to Student Wiki 
+: Before even starting this learning unit, Professor Steipe's Quercus page already had a link to the Wiki page. Therefor I had  some time to look at the wiki page and familiarize with it. 
+
+;Creating my Personal Wiki page
+: To fully participate in class, we had to create a our own personal wiki page. The learning unit page had a template to show how to structure our pages which made it a simple process. 
+
+;Creating my Journal and 
+: I also created the journal page, which was included in the User Page template. These pages are very important for my participation mark in the course. 
 
 == Results == 
 
