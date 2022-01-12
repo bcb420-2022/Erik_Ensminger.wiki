@@ -9,12 +9,12 @@ Actual time: TBD <br />
 == Procedure ==
 
 ; Access to Student Wiki 
-: Before even starting this learning unit, Professor Steipe's Quercus page already had a link to the Wiki page. Therefor I had  some time to look at the wiki page and familiarize with it. 
+: Acccess to student wiki was given through a issue ticket that had to be sent to the github page. It was simple process. We also had a markdown document "Unit - 1 Bioinfo Prep", which outlined some of the details of getting set up. 
 
 ;Creating my Personal Wiki page
-: To fully participate in class, we had to create a our own personal wiki page. The learning unit page had a template to show how to structure our pages which made it a simple process. 
+: To fully participate in class, we had to create our own personal wiki page. The unit document had a template to show how to structure our pages, which was very similar to the one from BCH441, which made it a simple process. 
 
-;Creating my Journal and 
+;Creating my first Journal 
 : I also created the journal page, which was included in the User Page template. These pages are very important for my participation mark in the course. 
 
 == Results == 
