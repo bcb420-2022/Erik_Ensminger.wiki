@@ -18,3 +18,11 @@ About ...
 
 ==Journal==
 # [https://github.com/bcb420-2022/Erik_Ensminger/wiki/J1:-Account-Setup J1: Account Setup]
+
+==Quick Links to Course Related pages==
+* Quercus 
+** https://q.utoronto.ca/courses/248455 
+* Course Wiki Page 
+** https://github.com/bcb420-2022
+* General Course Prep 
+** https://bcb420-2022.github.io/General_course_prep/ 
