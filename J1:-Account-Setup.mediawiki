@@ -1,1 +1,17 @@
-hello
+== Objective ==
+Setting up my github account, being added to the BCB420 github page, creating my wiki page, creating first journal entry 
+
+Started: 2022-01-10
+Completed: TBD
+Estimated time: 2h 
+Actual time: TBD
+
+== Procedure ==
+
+== Results == 
+
+== Conclusion == 
+
+== Outlook == 
+
+== References == 
