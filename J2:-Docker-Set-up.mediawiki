@@ -3,12 +3,13 @@ Setting up Docker to use for course assignments
  
 Started: 2022-01-13 <br />
 Completed: 2022-01-13 <br />
-Estimated time: 2 hr <br />
-Actual time: TBD <br />
+Estimated time: 1 hr <br />
+Actual time: 0.45 <br />
 
 == Procedure ==
 
-; Access to Student Wiki 
+; Downloading Docker from the web
+: Downloaded the intel version of Docker from [https://www.docker.com/products/docker-desktop Docker]  
 : Acccess to student wiki was given through a issue ticket that had to be sent to the github page. It was simple process. We also had a markdown document "Unit - 1 Bioinfo Prep", which outlined some of the details of getting set up. 
 
 ;Creating my Personal Wiki page
