@@ -1,0 +1,27 @@
+== Objective ==
+Setting up Docker to use for course assignments
+ 
+Started: 2022-01-13 <br />
+Completed: 2022-01-13 <br />
+Estimated time: 2 hr <br />
+Actual time: TBD <br />
+
+== Procedure ==
+
+; Access to Student Wiki 
+: Acccess to student wiki was given through a issue ticket that had to be sent to the github page. It was simple process. We also had a markdown document "Unit - 1 Bioinfo Prep", which outlined some of the details of getting set up. 
+
+;Creating my Personal Wiki page
+: To fully participate in class, we had to create our own personal wiki page. The unit document had a template to show how to structure our pages, which was very similar to the one from BCH441, which made it a simple process. 
+
+;Creating my first Journal 
+: I also created the journal page, which was included in the User Page template. These pages are very important for my participation mark in the course. 
+
+== Results == 
+
+== Conclusion == 
+
+== Outlook == 
+
+== References == 
+Steipe, B., & Isserlin, R. (Edited). (2022). Unit 1 - Bioinfo Prep. https://bcb420-2022.github.io/General_course_prep/
