@@ -18,7 +18,10 @@ Actual time: 0.45 <br />
 : This was a very simple process. I know many students with an M1 chip had problems with Docker, so I am glad I still have an older MacBook version
 ; Following steps to use Docker 
 : The course notebook R-basics had a detailed step-by-step process on how to set up Docker for our class. 
-: The terminal command process was straightforward, but took a bit of time to Pull all the needed data
+: I also set up a new directory on my computer, to save all course-related documents, which I can use Docker for. 
+: The terminal command process was straightforward, but took a bit of time to Pull all the needed data. 
+: I then opened my web browser to the specified local host, added a password, and was able to see the Rstudio in my webb rowser through Docker
+
 ; Creating my first Notebook 
 : I tested out the Docker capabilities by creating a simple notebook and downloading it as instructed in R-basics
 
