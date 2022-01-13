@@ -1,27 +1,37 @@
 == Objective ==
-Setting up my github account, being added to the BCB420 github page, creating my wiki page, creating first journal entry 
+This journal details my activity on Setting up my Github account, being added to the BCB420 GitHub page, creating my wiki page, creating the first journal entry. 
 
 Started: 2022-01-10 <br />
-Completed: TBD <br />
-Estimated time: 2 hr <br />
-Actual time: TBD <br />
+Completed: 2022-01-13 <br />
+Estimated time: 1hr <br />
+Actual time: 1.5 <br />
 
 == Procedure ==
 
+;1. Accessing to Student Wiki 
+
+;2. Creating my Personal Wiki page
+
+;3. Creating my first Journal entry 
+
+
+== Results == 
 ; Access to Student Wiki 
-: Acccess to student wiki was given through a issue ticket that had to be sent to the github page. It was simple process. We also had a markdown document "Unit - 1 Bioinfo Prep", which outlined some of the details of getting set up. 
+: Access to student wiki was given through an issue ticket that had to be sent to the github page.
+: We also had a markdown document "General course prep", which outlined some of the details of getting set up, making it a simple process
 
 ;Creating my Personal Wiki page
 : To fully participate in class, we had to create our own personal wiki page. The unit document had a template to show how to structure our pages, which was very similar to the one from BCH441, which made it a simple process. 
+: I also added an extra section "quick links: to which I can access course-related pages quickly
 
 ;Creating my first Journal 
-: I also created the journal page, which was included in the User Page template. These pages are very important for my participation mark in the course. 
+: I also created the journal page, which was included in the User Page template. In addition, I also created a second journal entry detailing the Docker set up. 
 
-== Results == 
 
 == Conclusion == 
+Overall, the process of setting up my github account being added to the course page was straightforward. My past courses BCH441, helped me with setting up with the journal entries and the overall wiki page set up.
 
 == Outlook == 
-
+Due to a large part of the mark in this course being  allocated for Journals, I will often use journals to make updates on my progress in the course. 
 == References == 
-Steipe, B., & Isserlin, R. (Edited). (2022). Unit 1 - Bioinfo Prep. https://bcb420-2022.github.io/General_course_prep/
+Steipe, B., & Isserlin, R. (Edited). (2022). General Course prep Prep. https://bcb420-2022.github.io/General_course_prep/
