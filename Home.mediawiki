@@ -17,7 +17,7 @@ About ...
 ----
 
 ==Journal==
-# [https://github.com/bcb420-2022/Erik_Ensminger/wiki/J1:-Account-Setup J1: Account Setup]
+# [https://github.com/bcb420-2022/Erik_Ensminger/wiki/J1:-Account-set-up J1: Account Setup]
 
 ==Quick Links to Course Related pages==
 * [https://q.utoronto.ca/courses/248455 Quercus]  
