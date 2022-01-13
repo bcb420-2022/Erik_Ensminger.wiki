@@ -9,20 +9,23 @@ Actual time: 0.45 <br />
 == Procedure ==
 
 ; Downloading Docker from the web
-: Downloaded the intel version of Docker from [https://www.docker.com/products/docker-desktop Docker]  
-: Acccess to student wiki was given through a issue ticket that had to be sent to the github page. It was simple process. We also had a markdown document "Unit - 1 Bioinfo Prep", which outlined some of the details of getting set up. 
-
-;Creating my Personal Wiki page
-: To fully participate in class, we had to create our own personal wiki page. The unit document had a template to show how to structure our pages, which was very similar to the one from BCH441, which made it a simple process. 
-
-;Creating my first Journal 
-: I also created the journal page, which was included in the User Page template. These pages are very important for my participation mark in the course. 
+; Following steps to use Docker 
+; Creating my first Notebook  
 
 == Results == 
+; Downloading Docker from the web
+: Downloaded the intel version of Docker from [https://www.docker.com/products/docker-desktop Docker]  
+: This was a very simple process. I know many students with an M1 chip had problems with Docker, so I am glad I still have an older MacBook version
+; Following steps to use Docker 
+: The course notebook R-basics had a detailed step-by-step process on how to set up Docker for our class. 
+: The terminal command process was straightforward, but took a bit of time to Pull all the needed data
+; Creating my first Notebook 
+: I tested out the Docker capabilities by creating a simple notebook and downloading it as instructed in R-basics
 
 == Conclusion == 
+Overall, Docker seems to be a useful tool. I have used Virtual Machines, and similar concepts in other courses, but the ease of use of Docker, is uncomparable. 
 
 == Outlook == 
-
+I look forward  to using Docker in the course! 
 == References == 
 Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github.io/R_basics/
