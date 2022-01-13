@@ -26,6 +26,6 @@ Actual time: 0.45 <br />
 Overall, Docker seems to be a useful tool. I have used Virtual Machines, and similar concepts in other courses, but the ease of use of Docker, is uncomparable. 
 
 == Outlook == 
-I look forward  to using Docker in the course! 
+I look forward  to using Docker in the course as it will ensure my program runs on all machines 
 == References == 
 Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github.io/R_basics/
