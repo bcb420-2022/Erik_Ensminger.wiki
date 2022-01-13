@@ -23,3 +23,4 @@ About ...
 * [https://q.utoronto.ca/courses/248455 Quercus]  
 * [https://github.com/bcb420-2022/Student_Wiki/wiki Course Wiki Page]
 * [https://bcb420-2022.github.io/General_course_prep/ General Course Prep]
+* [https://bcb420-2022.github.io/Bioinfo_Basics/ Bioinfo_Basics]
