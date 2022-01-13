@@ -24,4 +24,4 @@ Actual time: TBD <br />
 == Outlook == 
 
 == References == 
-Steipe, B., & Isserlin, R. (Edited). (2022). Unit 1 - Bioinfo Prep. https://bcb420-2022.github.io/General_course_prep/
+Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github.io/R_basics/
