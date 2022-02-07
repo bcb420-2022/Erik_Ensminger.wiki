@@ -32,3 +32,5 @@ Overall, Docker seems to be a useful tool. I have used Virtual Machines, and sim
 I look forward  to using Docker in the course as it will ensure my program runs on all machines 
 == References == 
 Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github.io/R_basics/
+
+Steipe, B., & Isserlin, R. (Edited). (2022). https://github.com/bcb420-2022/Bioinfo_Basics
