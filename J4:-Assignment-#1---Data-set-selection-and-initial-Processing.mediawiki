@@ -10,6 +10,7 @@ Actual time: ? <br />
 == Procedure ==
 
 ; Select an Expression Data set 
+; Information on the chosen study 
 ; Clean the data and map to HUGO symbols
 ; Apply Normalization
 ; Interpret  
@@ -21,8 +22,12 @@ Actual time: ? <br />
 : I followed the instructions given in lecture, going through the 'GEOmetadb.sqlite' file in r studio filtering for stem cell data sets of homo sapiens. 
 : I came across a study that looked at amniotic fluid stem cells, with 32 samples, and a count file of transcripts, therefore I chose this study. 
 
+; Information on the chosen study 
+
+
 ; Clean the data and map to HUGO symbols
-: In progress... 
+: I cleaned the data by removing low expressing genes in the data set. This was similaire to the example given in class. 
+
 
 == Conclusion == 
 ; In progress... 
