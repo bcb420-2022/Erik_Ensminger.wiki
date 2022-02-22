@@ -3,9 +3,9 @@
 The first assignment in this course focuses on selecting a data set of human cells, cleaning the data, and mapping to hugo symbols to finally interpret the data. 
  
 Started: 2022-02-10 <br />
-Completed: 2022-02-21 <br />
+Completed: 2022-02-22 <br />
 Estimated time: 10 hr <br />
-Actual time: ? <br />
+Actual time: 8 <br />
 
 == Procedure ==
 
