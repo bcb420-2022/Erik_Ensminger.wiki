@@ -21,7 +21,7 @@ About ...
 # [https://github.com/bcb420-2022/Erik_Ensminger/wiki/J2:-Docker-Set-up J2: Docker Set up]
 # [https://github.com/bcb420-2022/Erik_Ensminger/wiki/J3:-R--basics-&-Bioinformatics-basics J3: R-basics & Bioinformatics basics]
 # [https://github.com/bcb420-2022/Erik_Ensminger/wiki/J4:-Assignment-%231---Data-set-selection-and-initial-Processing J4: Assignment #1 - Data set selection and initial Processing]
-# [https://github.com/bcb420-2022/Erik_Ensminger/wiki/J4:-Assignment-%231---Data-set-selection-and-initial-Processing J5: Homework - Annotation Sources]
+# [https://github.com/bcb420-2022/Erik_Ensminger/wiki/J5:-Homework---Annotation-Sources J5: Homework - Annotation Sources]
 
 ==Quick Links to Course Related pages==
 * [https://q.utoronto.ca/courses/248455 Quercus]  
