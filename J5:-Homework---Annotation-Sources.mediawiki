@@ -14,7 +14,7 @@ Actual time: In progress... <br />
 
 == Results == 
 # Completing R-basics tutorial 
-:
+#* hello 
 
 == Conclusion == 
 Overall, since we have to have previous knowledge in R for this course, these tutorials were great in refreshing my memory. However, I realized there were some aspects of R taught in the tutorial, that I had previously not understood. Therefore, I was very happy to read and go through some of the example code. 
