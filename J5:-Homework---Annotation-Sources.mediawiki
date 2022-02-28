@@ -1,6 +1,6 @@
 == Objective ==
  
-Chosen annotation dataset for human genes: [https://www.ncbi.nlm.nih.gov/snp/ dbSNP] 
+Chosen annotation dataset for human genes: [http://vega.archive.ensembl.org/info/website/archive.html VEGA] 
  
 Started: 2022-01-13 <br />
 Completed: 2022-01-13 <br />
