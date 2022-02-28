@@ -36,3 +36,5 @@ I look forward to using my R-basics Rmd file as a helper when working on project
 Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github.io/R_basics/
 
 Steipe, B., & Isserlin, R. (Edited). (2022). https://github.com/bcb420-2022/Bioinfo_Basics
+
+Wilming, L. G., Gilbert, J. G., Howe, K., Trevanion, S., Hubbard, T., & Harrow, J. L. (2008). The vertebrate genome annotation (Vega) database. Nucleic acids research, 36(Database issue), D753–D760. https://doi.org/10.1093/nar/gkm987
