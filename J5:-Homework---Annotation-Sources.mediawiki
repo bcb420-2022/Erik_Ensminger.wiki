@@ -1,6 +1,6 @@
 == Objective ==
 To find an annotation dataset for human genes. 
-Chosen annotation dataset for human genes: [http://vega.archive.ensembl.org/info/website/archive.html VEGA]. Note VEGA was retired and is now available through [ftp.ensembl.org Ensembl ftp]. I chose to discuss VEGA in detail because I think it is important to note many database projects are in constant change, and may merge with other databases or be abandoned. When first looking at this database I thought it was still active. Only after closer inspection I found out it was no longer active. Thereby, finding the most updated versions is important as data is further annotated and changed based on new findings. 
+Chosen annotation dataset for human genes: [http://vega.archive.ensembl.org/info/website/archive.html VEGA]. Note VEGA was retired and is now available through [[ftp.ensembl.org]] Ensembl ftp. I chose to discuss VEGA in detail because I think it is important to note many database projects are in constant change, and may merge with other databases or be abandoned. When first looking at this database I thought it was still active. Only after closer inspection I found out it was no longer active. Thereby, finding the most updated versions is important as data is further annotated and changed based on new findings. 
  
 Started: 2022-01-13 <br />
 Completed: 2022-01-13 <br />
@@ -18,7 +18,7 @@ Actual time: 1hr <br />
 #* VEGA is no longer updated but was last maintained February 2020. The VEGA archive can now be accesible on the ENSEMBLE archive. 
 
 # Where can I find this data?
-#* It is accessible through [vega.archive.ensembl.org VEGA archive on ensemble] and its ftp of ENSEMBLE [ftp.ensembl.org] 
+#* It is accessible through [vega.archive.ensembl.org VEGA archive on ensemble] and its ftp of ENSEMBLE [[ftp.ensembl.org]]
 
 # How is the data formatted and released? Does it exist in some sort of standard file format?
 #*  File formats were FASTA files downloadable for the VEGA ftp site, now ftp ensemble.
