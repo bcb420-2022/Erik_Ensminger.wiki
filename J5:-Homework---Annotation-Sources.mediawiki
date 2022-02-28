@@ -27,11 +27,6 @@ Actual time: 1hr <br />
 # What identifiers are associated with these annotations?
 #* Identifiers include CCDS which were assigned translations. External sources such as HGNC, EntrezGene, OMIM and PubMed were also added. 
 
-== Conclusion == 
-Overall, since we have to have previous knowledge in R for this course, these tutorials were great in refreshing my memory. However, I realized there were some aspects of R taught in the tutorial, that I had previously not understood. Therefore, I was very happy to read and go through some of the example code. 
-
-== Outlook == 
-I look forward to using my R-basics Rmd file as a helper when working on projects. In addition, I plan on updating my Rmd file, with new information throughout the course, as I am sure there will be a lot more that I will learn. 
 == References == 
 Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github.io/R_basics/
 
