@@ -13,8 +13,26 @@ Actual time: In progress... <br />
 ; Going over bioinformatics basics tutorial  
 
 == Results == 
-# Completing R-basics tutorial 
-#* hello 
+# What sort of data is it? What sort of information does it offer us?
+#* 
+
+# When and where was is published?
+#* 
+
+# Is this annotation set updated regularly or is it a static source?
+#* 
+
+# Where can I find this data?
+#*
+
+# How is the data formatted and released? Does it exist in some sort of standard file format?
+#* 
+
+# How is the data formatted and released? Does it exist in some sort of standard file format?
+#* 
+
+# What identifiers are associated with these annotations?
+#* 
 
 == Conclusion == 
 Overall, since we have to have previous knowledge in R for this course, these tutorials were great in refreshing my memory. However, I realized there were some aspects of R taught in the tutorial, that I had previously not understood. Therefore, I was very happy to read and go through some of the example code. 
