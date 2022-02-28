@@ -7,11 +7,6 @@ Completed: 2022-01-13 <br />
 Estimated time: 2 hr <br />
 Actual time: In progress... <br />
 
-== Procedure ==
-
-; Completing R-basics tutorial 
-; Going over bioinformatics basics tutorial  
-
 == Results == 
 # What sort of data is it? What sort of information does it offer us?
 #* 
