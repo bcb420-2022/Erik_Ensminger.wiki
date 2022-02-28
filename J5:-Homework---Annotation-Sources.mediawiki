@@ -1,24 +1,24 @@
 == Objective ==
  
-Main objective is to find an annotation data set and find information related to this data set. 
+Chosen annotation dataset for human genes: [https://www.ncbi.nlm.nih.gov/snp/ dbSNP] 
  
 Started: 2022-01-13 <br />
 Completed: 2022-01-13 <br />
 Estimated time: 2 hr <br />
-Actual time: In progress... <br />
+Actual time: 1 <br />
 
 == Results == 
 # What sort of data is it? What sort of information does it offer us?
-#* 
+#* dbSNP, which stand for Single Nucluetide Polymorphism database, that contains single nucleotide variations, small-scale insertions and deletions. dbSNP is the basis for many variant resources such as OMIM, SNPedia, and Variant Annotation Integrator. 
 
 # When and where was is published?
-#* 
+#* dbSNP was established in August 1999, through the collaboration of NCBI and National Human Genome Research Institute. 
 
 # Is this annotation set updated regularly or is it a static source?
-#* 
+#* dbSNP is updated regularly and accepts 
 
 # Where can I find this data?
-#*
+#* Data is hosted by NCBI 
 
 # How is the data formatted and released? Does it exist in some sort of standard file format?
 #* 
