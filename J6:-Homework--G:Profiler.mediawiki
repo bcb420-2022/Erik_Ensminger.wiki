@@ -1,1 +1,37 @@
-hello
+== Objective ==
+The objective of this homework assignment is to try out G:Profiler using the given data set. Knowing how to run this type of analysis is important for assignment 2, as we will run it for our dataset. 
+ 
+Started: 2022-02-28 <br />
+Completed: 2022-02-28 <br />
+Estimated time: 1 hr <br />
+Actual time: 1hr <br />
+
+== Results == 
+# What is the top term returned in each data source?
+#* The Vertebrate Genome Annotation (VEGA) database was collection of manual generated annnoated genomic sequences. VEGA contains others vertebrate animal annotated genes in addition to humans. To note is that the last update to VEGA was made in 2017 and is now archived. Fortunately, the annotated data is still accessible through other databases: [https://www.gencodegenes.org/ GENCODE], and [http://useast.ensembl.org/index.html Ensembl]. 
+
+# How many genes are in each of the above genesets returned?
+#* VEGA was established in 2004, by the Havana Group of the Wellcome Sanger Institute. It is accessible through [vega.archive.ensembl.org VEGA archive on ensemble] 
+
+# Is this annotation set updated regularly or is it a static source?
+#* VEGA is no longer updated but was last maintained February 2020. The VEGA archive can now be accesible on the ENSEMBLE archive. 
+
+# How many genes from our query are found in the above genesets?
+#* It is accessible through [vega.archive.ensembl.org VEGA archive on ensemble] and its ftp of ENSEMBLE [ftp.ensembl.org ftp.ensembl.org]
+
+# Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+#*  File formats were FASTA files downloadable for the VEGA ftp site, now ftp ensemble.
+
+
+# Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+#* Identifiers include CCDS which were assigned translations. External sources such as HGNC, EntrezGene, OMIM and PubMed were also added. 
+
+# Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+#* 
+
+== References == 
+Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github.io/R_basics/
+
+Steipe, B., & Isserlin, R. (Edited). (2022). https://github.com/bcb420-2022/Bioinfo_Basics
+
+G:Profiler. https://biit.cs.ut.ee/gprofiler/gost
