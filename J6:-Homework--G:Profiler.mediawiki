@@ -1,8 +1,8 @@
 == Objective ==
 The objective of this homework assignment is to try out G:Profiler using the given data set. Knowing how to run this type of analysis is important for assignment 2, as we will run it for our dataset. 
  
-Started: 2022-02-28 <br />
-Completed: 2022-02-28 <br />
+Started: 2022-03-08 <br />
+Completed: 2022-03-08 <br />
 Estimated time: 1 hr <br />
 Actual time: 1hr <br />
 
