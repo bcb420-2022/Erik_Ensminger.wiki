@@ -28,11 +28,14 @@ Actual time: 1hr <br />
 
 
 # Which of the 4 ovarian cancer expression subtypes do you think this list represents?
-#* Identifiers include CCDS which were assigned translations. External sources such as HGNC, EntrezGene, OMIM and PubMed were also added. 
+#* From the expression data we many of the pathways have some association with immunoregulation, immune system. Thereby, the list represents some type of  immunoreactive cancer subtype (Z. Liu et al. 2020). 
 
 # Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
-#* #* For GO biological processes: Immune system  process
+#* GO biological processes: 
+#** Respond to stimulus 
+#** Cellular  Response to  Stimnulus
+#** response to stimulus
 #* Reactome: N/A
 #* WikiPathways: N/A
 
@@ -41,4 +44,7 @@ Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github
 
 Steipe, B., & Isserlin, R. (Edited). (2022). https://github.com/bcb420-2022/Bioinfo_Basics
 
+Konecny GE, Wang C, Hamidi H, et al. Prognostic and therapeutic relevance of molecular subtypes in high-grade serous ovarian cancer. J Natl Cancer Inst. 2014;106(10):dju249. Published 2014 Sep 30. doi:10.1093/jnci/dju249
+
 G:Profiler. https://biit.cs.ut.ee/gprofiler/gost
+
