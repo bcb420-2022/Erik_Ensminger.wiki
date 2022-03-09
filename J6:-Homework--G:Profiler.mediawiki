@@ -39,6 +39,10 @@ Actual time: 1hr <br />
 #* Reactome: N/A
 #* WikiPathways: N/A
 
+== Conclusion ==
+
+As mentioned in the objectives, knowing how to use G:profiler is needed for assignment 2, but also fundemental for bioinformatics research in the  future.
+
 == References == 
 Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github.io/R_basics/
 
