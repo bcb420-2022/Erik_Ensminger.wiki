@@ -8,26 +8,33 @@ Actual time: 1hr <br />
 
 == Results == 
 # What is the top term returned in each data source?
-#* The Vertebrate Genome Annotation (VEGA) database was collection of manual generated annnoated genomic sequences. VEGA contains others vertebrate animal annotated genes in addition to humans. To note is that the last update to VEGA was made in 2017 and is now archived. Fortunately, the annotated data is still accessible through other databases: [https://www.gencodegenes.org/ GENCODE], and [http://useast.ensembl.org/index.html Ensembl]. 
+#* For GO biological processes: Immune system  process
+#* Reactome: Immune System
+#* WikiPathways: Allograft Rejection 
+
 
 # How many genes are in each of the above genesets returned?
-#* VEGA was established in 2004, by the Havana Group of the Wellcome Sanger Institute. It is accessible through [vega.archive.ensembl.org VEGA archive on ensemble] 
-
-# Is this annotation set updated regularly or is it a static source?
-#* VEGA is no longer updated but was last maintained February 2020. The VEGA archive can now be accesible on the ENSEMBLE archive. 
+#* For GO biological processes - "Immune system  process": 2741
+#* Reactome - "Immune System": 2041
+#* WikiPathways - "Allograft Rejection": 88
 
 # How many genes from our query are found in the above genesets?
-#* It is accessible through [vega.archive.ensembl.org VEGA archive on ensemble] and its ftp of ENSEMBLE [ftp.ensembl.org ftp.ensembl.org]
+#* GO biological processes - "Immune system  process": 1508
+#* Reactome - "Immune System": 221
+#* WikiPathways - "Allograft Rejection": 32
 
 # Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
-#*  File formats were FASTA files downloadable for the VEGA ftp site, now ftp ensemble.
+#*  Yes, the top terms in each of datasets chaged for GO biological processes and Reactome to "positive regulation of leukocyte cell-cell adhesion" and "Immunoregulatory interactions between a Lymphoid and non-lymphoid cell", respectively. However, the top term for WikiPathways is still "Allograft Rejection".
 
 
 # Which of the 4 ovarian cancer expression subtypes do you think this list represents?
 #* Identifiers include CCDS which were assigned translations. External sources such as HGNC, EntrezGene, OMIM and PubMed were also added. 
 
 # Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
-#* 
+
+#* #* For GO biological processes: Immune system  process
+#* Reactome: N/A
+#* WikiPathways: N/A
 
 == References == 
 Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github.io/R_basics/
