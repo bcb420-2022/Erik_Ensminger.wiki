@@ -1,0 +1,54 @@
+== Objective ==
+ 
+The second assignment focuses on differential expression of my datasey
+ 
+Started: 2022-03-08 <br />
+Completed: 2022-03-15 <br />
+Estimated time: 10 hr <br />
+Actual time: 8 <br />
+
+== Procedure ==
+
+; Select an Expression Data set 
+; Information on the chosen study 
+; Clean the data and map to HUGO symbols
+; Apply Normalization
+; Interpret  
+
+== Results == 
+; Select an Expression Data set  
+: Selecting an appropriate data set was probably the most important step, since we are using tthis data set for the entire course.   
+: Since I am very interested in stem cell research I wanted to find a data set related to this field. 
+: I followed the instructions given in lecture, going through the 'GEOmetadb.sqlite' file in r studio filtering for stem cell data sets of homo sapiens. 
+: I came across a study that looked at amniotic fluid stem cells, with 32 samples, and a count file of transcripts, therefore I chose this study. 
+: Check out the study here: [https://0-www-ncbi-nlm-nih-gov.brum.beds.ac.uk/geo/query/acc.cgi?acc=GSE164692 GSE164692]
+
+; Information on the chosen research paper by Casciaro et al.
+: Study focuses on using fractioning technique to characterise the sub-populations of haFSCs
+: haFSC populations used for RNA-seq data were obtained from 8 pregnant women, known as the donors in the count file  
+: Each of the donors haFSCs population were sorted through Non-Equilibrium Earth Gravity Assisted Field Flow Fractionation principles, whereby cells were run through a fraction.
+
+; Clean the data and map to HUGO symbols
+: I cleaned the data by removing low expressing genes in the data set. This was similaire to the example given in class. 
+
+; Apply Normalization
+: For the normalization step I decided to use the TMM method, due to the researchers in the paper also using this method. 
+
+; Interpret 
+: Interpretation of data set was achieved through plotting the non-normalized and normalized data. 
+: The plots I made were PlotMDS, Density Plots, BCV Plot and Box-Plot 
+: For the full interpretation, check out the assignment rmd or html file. 
+
+== Conclusion ==  
+: Altough I am not seeing major changes from filtering/cleaning the data, I have removed the most prominent outliers. 
+: I also think the data set is very interesting since the data is not just comparing knockdown of different genes, but actual comparisons of donors and the heterogeinity among the donors, which can lead to major differences even for the same sample fractions. 
+
+== Outlook == 
+: Overall, I think I removed a lot of noise from my data set in this assignment, and I am preparred for the future assignments. 
+
+== References == 
+Casciaro, F., Zia, S., Forcato, M., Zavatti, M., Beretti, F., Bertucci, E., Zattoni, A., Reschiglian, P., Alviano, F., Bonsi, L., Follo, M. Y., Demaria, M., Roda, B., & Maraldi, T. (2021). Unravelling Heterogeneity of Amplified Human Amniotic Fluid Stem Cells Sub-Populations. Cells, 10(1), 158. https://doi.org/10.3390/cells10010158
+
+Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github.io/R_basics/
+
+Steipe, B., & Isserlin, R. (Edited). (2022). https://github.com/bcb420-2022/Bioinfo_Basics
