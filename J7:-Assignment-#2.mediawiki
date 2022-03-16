@@ -33,18 +33,24 @@ Actual time: 11h <br />
 : I analysed these two lists in the G:profiler to find some associated terms. 
 : Here are the results 
 
-# Upregulated Genes: [https://biit.cs.ut.ee/gplink/l/T5UB36XlQk Link to the upregulated G:Profiler analysis]  
+# Upregulated Genes: 
+#* [https://biit.cs.ut.ee/gplink/l/T5UB36XlQk Link to the upregulated G:Profiler analysis]  
+#* [https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Data/GSE164692_upregulated_genes.txt Link to Upregulated gene list file] 
 #* GO Biological Process: Cytoplasmic Translation
 #* Reactome: Euakryotic Translation Elongation 
 #* WikiPathways: Cytoplasmic Ribosomal Proteins.
 
 
-# Downregulated genes: [https://biit.cs.ut.ee/gplink/l/yZn9fN22TA Link to the downregulated G:Profiler analysis]  
+# Downregulated genes: 
+#* [https://biit.cs.ut.ee/gplink/l/yZn9fN22TA Link to the downregulated G:Profiler analysis]  
+#* [https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Data/GSE164692_downregulated_genes.txt Link to downregulated gene list file] 
 #* GO Biological Process: endodermal cell differentiation 
 #* Reactome: Collagen biosynthesis and modifying enzymes 
 #* WikiPathways: Small cell lung cancer
 
-# Whole List Genes: [https://biit.cs.ut.ee/gplink/l/djykc7XjQG  Link to the whole list gene G:Profiler analysis]  
+# Whole List Genes: 
+#* [https://biit.cs.ut.ee/gplink/l/djykc7XjQG  Link to the whole list gene G:Profiler analysis] 
+#* [https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Data/GSE164692_ranked_genelist.txt Link to whole gene list file]
 #* GO Biological Process: protein modification process 
 #* Reactome: Regulation of PTEN stability and activity 
 #* WikiPathways: Lipid metabolism pathway
