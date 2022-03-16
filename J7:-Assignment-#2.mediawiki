@@ -1,6 +1,6 @@
 == Objective ==
  
-The second assignment focuses on differential expression of my datasey
+The second assignment focuses on differential expression of my dataset, and threshold analysis. 
  
 Started: 2022-03-08 <br />
 Completed: 2022-03-15 <br />
