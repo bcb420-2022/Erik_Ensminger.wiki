@@ -66,8 +66,7 @@ Actual time: 11h <br />
 ; Interpret 
 : The upregulated genes were heavily associated to terms that were needed for protein translation.
 : Interestingly, downregulated genes of the data set were associated to endodermal cell differentiation. Since stem cells maintain their pluripotency and rarely differentitate into a specifiec cell-fate it made sense to see this term in the downregulated set. 
-: The plots I made were PlotMDS, Density Plots, BCV Plot and Box-Plot 
-: For the full interpretation, check out the assignment rmd or html file. 
+
 
 == Conclusion ==  
 : Although the differential expression analysis did not produce any significant results, the Thresholded over-representation analysis was able to give me a better idea of the associated functions of the genes in the data set. 
