@@ -32,10 +32,19 @@ Actual time: 11h <br />
 : The second part of the assignment focused on finding up and down regulated genes in the data set. From analysis using the edgeR package, I was able to identify about ~380 up-regulated and ~400 down regulated genes. 
 : I analysed these two lists in the G:profiler to find some associated terms. 
 : Here are the results 
+
 # Upregulated Genes: 
 #* GO Biological Process: Cytoplasmic Translation
 #* Reactome: Euakryotic Translation Elongation 
 #* WikiPathways: Cytoplasmic Ribosomal Proteins.
+
+
+#Downregulated genes: [https://biit.cs.ut.ee/gplink/l/yZn9fN22TA Link to the downregulated G:Profiler analysis]  
+#* GO Biological Process: endodermal cell differentiation 
+#* Reactome: Collagen biosynthesis and modifying enzymes 
+#* WikiPathways: Small cell lung cancer
+
+
 
 
 ; Apply Normalization
