@@ -31,6 +31,9 @@ Actual time: 11h <br />
 ; Thresholded over-representation analysis 
 : The second part of the assignment focused on finding up and down regulated genes in the data set. From analysis using the edgeR package, I was able to identify about ~380 up-regulated and ~400 down regulated genes. 
 : I analysed these two lists in the G:profiler to find some associated terms. 
+: Here is the set up page I used, with the specified parameters I used for every analysis. 
+[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Figures/G_profiler_set_up.png|alt=octocat]]
+
 : Here are the results 
 
 # Upregulated Genes: 
@@ -47,6 +50,7 @@ Actual time: 11h <br />
 #* GO Biological Process: endodermal cell differentiation 
 #* Reactome: Collagen biosynthesis and modifying enzymes 
 #* WikiPathways: Small cell lung cancer
+[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Figures/Figure_downRegulated.png|alt=octocat]]
 
 # Whole List Genes: 
 #* [https://biit.cs.ut.ee/gplink/l/djykc7XjQG  Link to the whole list gene G:Profiler analysis] 
@@ -54,23 +58,22 @@ Actual time: 11h <br />
 #* GO Biological Process: protein modification process 
 #* Reactome: Regulation of PTEN stability and activity 
 #* WikiPathways: Lipid metabolism pathway
-
-
+[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Figures/Figure_downRegulated.png|alt=octocat]]
 
 ; Apply Normalization
 : For the normalization step I decided to use the TMM method, due to the researchers in the paper also using this method. 
 
 ; Interpret 
-: Interpretation of data set was achieved through plotting the non-normalized and normalized data. 
+: The upregulated genes were heavily associated to terms that were needed for protein translation.
+: Interestingly, downregulated genes of the data set were associated to endodermal cell differentiation. Since stem cells maintain their pluripotency and rarely differentitate into a specifiec cell-fate it made sense to see this term in the downregulated set. 
 : The plots I made were PlotMDS, Density Plots, BCV Plot and Box-Plot 
 : For the full interpretation, check out the assignment rmd or html file. 
 
 == Conclusion ==  
-: Altough I am not seeing major changes from filtering/cleaning the data, I have removed the most prominent outliers. 
-: I also think the data set is very interesting since the data is not just comparing knockdown of different genes, but actual comparisons of donors and the heterogeinity among the donors, which can lead to major differences even for the same sample fractions. 
+: Although the differential expression analysis did not produce any significant results, the Thresholded over-representation analysis was able to give me a better idea of the associated functions of the genes in the data set. 
 
 == Outlook == 
-: Overall, I think I removed a lot of noise from my data set in this assignment, and I am preparred for the future assignments. 
+: I can now focus on a3, which will look to further analyse the data set by doing pathway analysis. 
 
 == References == 
 Casciaro, F., Zia, S., Forcato, M., Zavatti, M., Beretti, F., Bertucci, E., Zattoni, A., Reschiglian, P., Alviano, F., Bonsi, L., Follo, M. Y., Demaria, M., Roda, B., & Maraldi, T. (2021). Unravelling Heterogeneity of Amplified Human Amniotic Fluid Stem Cells Sub-Populations. Cells, 10(1), 158. https://doi.org/10.3390/cells10010158
