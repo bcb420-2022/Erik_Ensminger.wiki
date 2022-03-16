@@ -5,7 +5,7 @@ The second assignment focuses on differential expression of my dataset, and thre
 Started: 2022-03-08 <br />
 Completed: 2022-03-15 <br />
 Estimated time: 10 hr <br />
-Actual time: 8 <br />
+Actual time: 11h <br />
 
 == Procedure ==
 
@@ -23,13 +23,15 @@ Actual time: 8 <br />
 : Already from the results in A1, it was hard to interpret and analyze the data set for specific genetic trends. 
 : In addition, the paper did not focus on specific genes to analyze but looked at many different genes to determine if the fractioning technique they used to sort the stem cells was an accurate representation of the stem cell niche. 
 
-; Information on the chosen research paper by Casciaro et al.
-: Study focuses on using fractioning technique to characterise the sub-populations of haFSCs
-: haFSC populations used for RNA-seq data were obtained from 8 pregnant women, known as the donors in the count file  
-: Each of the donors haFSCs population were sorted through Non-Equilibrium Earth Gravity Assisted Field Flow Fractionation principles, whereby cells were run through a fraction.
+; Differential Gene Expression 
+: In order to perform differential gene expression for this data set, we first needed to create a model that could accurately represent the given data and analyze some of the research questions proposed by the researchers. Questions researchers had included how much the patient heterogeneity would have an effect on the differences between cells sorted into the same fractions, and how different would cells be that were sorted into different fractions. 
+: Thereby, we needed to consider the high heterogeneity amongst the donors in our data set, in addition to the different fractions into which the cells would be sorted. 
+: From heat mapping the models, there were no significant trends that were obvious in the data set. I even further restricted the p-values of the given data set that were analyzed in the heat map, but again no significant trends could be observed. 
 
-; Clean the data and map to HUGO symbols
-: I cleaned the data by removing low expressing genes in the data set. This was similaire to the example given in class. 
+; Thresholded over-representation analysis 
+: The second part of the assignment focused on finding up and down regulated genes in the data set. From analysis using the edgeR package, I was able to identify about ~380 up-regulated and ~400 down regulated genes. 
+: I analysed these two lists in the G:profiler to find some associated terms. 
+: Here are the results 
 
 ; Apply Normalization
 : For the normalization step I decided to use the TMM method, due to the researchers in the paper also using this method. 
