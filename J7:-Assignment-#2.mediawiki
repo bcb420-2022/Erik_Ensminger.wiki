@@ -9,19 +9,19 @@ Actual time: 8 <br />
 
 == Procedure ==
 
-; Select an Expression Data set 
-; Information on the chosen study 
-; Clean the data and map to HUGO symbols
-; Apply Normalization
+; Background on my Assignment 1 approaches 
+; Differential Gene Expression 
+; Thresholded over-representation analysis 
 ; Interpret  
 
 == Results == 
-; Select an Expression Data set  
-: Selecting an appropriate data set was probably the most important step, since we are using tthis data set for the entire course.   
-: Since I am very interested in stem cell research I wanted to find a data set related to this field. 
-: I followed the instructions given in lecture, going through the 'GEOmetadb.sqlite' file in r studio filtering for stem cell data sets of homo sapiens. 
-: I came across a study that looked at amniotic fluid stem cells, with 32 samples, and a count file of transcripts, therefore I chose this study. 
-: Check out the study here: [https://0-www-ncbi-nlm-nih-gov.brum.beds.ac.uk/geo/query/acc.cgi?acc=GSE164692 GSE164692]
+; Background on my Assignment 1 approaches
+: The gene data set that I chose for this course focuses on a paper by Casciaro et al. in which the researchers studied stem cell niches through a novel fractioning technique that sorts the stem cells based on cell properties.  
+: Each cell donor had 5 different samples, F1, F2, F3, F4, Ftot. These samples were dependent on which fraction the donor's cells was sorted into 
+: The gene data set had major differences between donors due to their high heterogeneity. 
+
+: Already from the results in A1, it was hard to interpret and analyze the data set for specific genetic trends. 
+: In addition, the paper did not focus on specific genes to analyze but looked at many different genes to determine if the fractioning technique they used to sort the stem cells was an accurate representation of the stem cell niche. 
 
 ; Information on the chosen research paper by Casciaro et al.
 : Study focuses on using fractioning technique to characterise the sub-populations of haFSCs
