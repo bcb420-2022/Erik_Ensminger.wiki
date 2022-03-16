@@ -39,7 +39,7 @@ Actual time: 11h <br />
 #* GO Biological Process: Cytoplasmic Translation
 #* Reactome: Euakryotic Translation Elongation 
 #* WikiPathways: Cytoplasmic Ribosomal Proteins.
-[[https://github.com/USERNAME/REPOSITORY/blob/main/img/octocat.png|alt=octocat]]
+[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Figures/Figure_upRegulated.png|alt=octocat]]
 
 # Downregulated genes: 
 #* [https://biit.cs.ut.ee/gplink/l/yZn9fN22TA Link to the downregulated G:Profiler analysis]  
