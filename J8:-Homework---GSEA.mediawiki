@@ -1,1 +1,59 @@
-hello
+== Objective ==
+Objective of this homework is to use practice using GSEA. For this practice, we are using data of mesenchymal and immunoreactive ovarian cancer. 
+ 
+Started: 2022-03-22 <br />
+Completed: 2022-03-? <br />
+Estimated time: 1.5 hr <br />
+Actual time: 1hr <br />
+== Set up == 
+
+We first needed to obtain the data files. In lecture, we learned we could this through this script: 
+
+<pre> 
+data_dir <- paste0(getwd(), "/")
+ gmt_url = "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"
+ # list all the files on the server
+ filenames = RCurl::getURL(gmt_url)
+ tc = textConnection(filenames)
+ contents = readLines(tc)
+ close(tc)
+ # get the gmt that has all the pathways and does not include terms inferred
+ # from electronic annotations(IEA) start with gmt file that has pathways only
+ rx = gregexpr("(?<=<a href=\")(.*.GOBP_AllPathways_no_GO_iea.*.)(.gmt)(?=\">)", contents,
+              perl = TRUE)
+ gmt_file = unlist(regmatches(contents, rx))
+ dest_gmt_file <- file.path(data_dir, gmt_file)
+ download.file(paste(gmt_url, gmt_file, sep = ""), destfile = dest_gmt_file)
+</pre> 
+== Results == 
+# Explain the reasons for using each of the above parameters.
+
+
+
+# What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: 
+## What is its pvalue, ES, NES and FDR associated with it.
+## How many genes in its leading edge? 
+## What is the top gene associated with this geneset.
+
+# What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: 
+## What is its pvalue, ES, NES and FDR associated with it.
+#*
+## How many genes in its leading edge? 
+## What is the top gene associated with this geneset.
+
+
+
+
+== Conclusion ==
+
+As mentioned in the objectives, knowing how to use G:profiler is needed for assignment 2, but also fundemental for bioinformatics research in the  future.
+
+== References == 
+Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github.io/R_basics/
+
+Steipe, B., & Isserlin, R. (Edited). (2022). https://github.com/bcb420-2022/Bioinfo_Basics
+
+Konecny GE, Wang C, Hamidi H, et al. Prognostic and therapeutic relevance of molecular subtypes in high-grade serous ovarian cancer. J Natl Cancer Inst. 2014;106(10):dju249. Published 2014 Sep 30. doi:10.1093/jnci/dju249
+
+G:Profiler. https://biit.cs.ut.ee/gprofiler/gost
+
