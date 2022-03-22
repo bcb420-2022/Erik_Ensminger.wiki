@@ -7,7 +7,7 @@ Estimated time: 1.5 hr <br />
 Actual time: 1hr <br />
 == Set up == 
 
-We first needed to obtain the data files. In lecture, we learned we could this through this script: 
+We first needed to obtain the gene set data files. In lecture, we learned we could this through this script: 
 
 <pre> 
 data_dir <- paste0(getwd(), "/")
@@ -25,6 +25,8 @@ data_dir <- paste0(getwd(), "/")
  dest_gmt_file <- file.path(data_dir, gmt_file)
  download.file(paste(gmt_url, gmt_file, sep = ""), destfile = dest_gmt_file)
 </pre> 
+
+
 == Results == 
 # Explain the reasons for using each of the above parameters.
 
