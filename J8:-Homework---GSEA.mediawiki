@@ -57,5 +57,7 @@ Steipe, B., & Isserlin, R. (Edited). (2022). https://github.com/bcb420-2022/Bioi
 
 Konecny GE, Wang C, Hamidi H, et al. Prognostic and therapeutic relevance of molecular subtypes in high-grade serous ovarian cancer. J Natl Cancer Inst. 2014;106(10):dju249. Published 2014 Sep 30. doi:10.1093/jnci/dju249
 
-G:Profiler. https://biit.cs.ut.ee/gprofiler/gost
+Immuno Ranked Files: https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk 
+
+Genesets: http://download.baderlab.org/EM_Genesets/ 
 
