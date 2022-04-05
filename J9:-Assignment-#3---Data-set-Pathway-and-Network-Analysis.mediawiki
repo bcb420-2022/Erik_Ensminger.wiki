@@ -66,19 +66,21 @@ download.file(paste(gmt_url, gmt_file, sep = ""), destfile = dest_gmt_file)
 
 [[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A3/BCB420_Assignment3_Figures/p53%20transcriptional%20gene%20network.png|alt=octocat]]
 
-; Interpret 
-: The upregulated genes were heavily associated to terms that were needed for protein translation.
-: Interestingly, downregulated genes of the data set were associated to endodermal cell differentiation. Since stem cells maintain their pluripotency and rarely differentitate into a specifiec cell-fate it made sense to see this term in the downregulated set. 
-
 
 == Conclusion ==  
-: Although the differential expression analysis did not produce any significant results, the Thresholded over-representation analysis was able to give me a better idea of the associated functions of the genes in the data set. 
+: I found this assignmnet very interesting. It gave me a broader view of the whole gene expression system, and I was able to obtain some information of the genes are their regulatory function. 
+: : Especially, I found that the p53 TF was associated with many different processes involved in cell cycle, including cell differentiation. Since these are important for stem cells. 
 
-== Outlook == 
-: I can now focus on a3, which will look to further analyse the data set by doing pathway analysis. 
+
 
 == References == 
 Casciaro, F., Zia, S., Forcato, M., Zavatti, M., Beretti, F., Bertucci, E., Zattoni, A., Reschiglian, P., Alviano, F., Bonsi, L., Follo, M. Y., Demaria, M., Roda, B., & Maraldi, T. (2021). Unravelling Heterogeneity of Amplified Human Amniotic Fluid Stem Cells Sub-Populations. Cells, 10(1), 158. https://doi.org/10.3390/cells10010158
+
+Reimand, J., Isserlin, R., Voisin, V. et al. Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap. Nat Protoc 14, 482–517 (2019). https://doi.org/10.1038/s41596-018-0103-9
+
+Mootha, V. K., Lindgren, C. M., Eriksson, K. F., Subramanian, A., Sihag, S., Lehar, J., Puigserver, P., Carlsson, E., Ridderstrale, M., Laurila, E., et al. (2003). PGC-1alpha-responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes. Nat Genet 34, 267-273.
+
+Shannon, P., Markiel, A., Ozier, O., Baliga, N. S., Wang, J. T., Ramage, D., … Ideker, T. (2003). Cytoscape: a software environment for integrated models of biomolecular interaction networks. Genome Research, 13(11), 2498–2504.
 
 Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github.io/R_basics/
 
