@@ -69,7 +69,7 @@ download.file(paste(gmt_url, gmt_file, sep = ""), destfile = dest_gmt_file)
 
 == Conclusion ==  
 : I found this assignmnet very interesting. It gave me a broader view of the whole gene expression system, and I was able to obtain some information of the genes are their regulatory function. 
-: : Especially, I found that the p53 TF was associated with many different processes involved in cell cycle, including cell differentiation. Since these are important for stem cells. 
+: : Especially, I found that the p53 TF was associated with many different processes involved in cell cycle, including cell differentiation. Since these are important for stem cell identification, I believe the study was able to verify some of the stem cell markers / properties. 
 
 
 
