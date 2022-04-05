@@ -46,36 +46,25 @@ download.file(paste(gmt_url, gmt_file, sep = ""), destfile = dest_gmt_file)
 : I then downloaded Cytoscape, and the EnrichmentMap app. 
 : To create the Enrichment Map, I was simply able to upload the GSEA folder from the GSEA analysis. I used most the of the default parameters to first create the graph. 
 : I then found some of the major themes in the network. Here are the results: 
-[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Figures/Figure_upRegulated.png|alt=octocat]]
+[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A3/BCB420_Assignment3_Figures/BCB420_A3_ranked_GSEA.GseaPreranked_befor_theme.png|alt=octocat]]
+: One of the major themes were damage degredation securin 
 
 
 
-# Upregulated Genes: 
-#* [https://biit.cs.ut.ee/gplink/l/T5UB36XlQk Link to the upregulated G:Profiler analysis]  
-#* [https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Data/GSE164692_upregulated_genes.txt Link to Upregulated gene list file] 
-#* GO Biological Process: Cytoplasmic Translation
-#* Reactome: Euakryotic Translation Elongation 
-#* WikiPathways: Cytoplasmic Ribosomal Proteins.
-[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Figures/Figure_upRegulated.png|alt=octocat]]
-
-# Downregulated genes: 
-#* [https://biit.cs.ut.ee/gplink/l/yZn9fN22TA Link to the downregulated G:Profiler analysis]  
-#* [https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Data/GSE164692_downregulated_genes.txt Link to downregulated gene list file] 
-#* GO Biological Process: endodermal cell differentiation 
-#* Reactome: Collagen biosynthesis and modifying enzymes 
-#* WikiPathways: Small cell lung cancer
-[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Figures/Figure_downRegulated.png|alt=octocat]]
-
-# Whole List Genes: 
-#* [https://biit.cs.ut.ee/gplink/l/djykc7XjQG  Link to the whole list gene G:Profiler analysis] 
-#* [https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Data/GSE164692_ranked_genelist.txt Link to whole gene list file]
+; Interpret findings 
+: In Assignment 2, for the whole list of genes the most important processes that were found through G:Profiler were: 
+: Whole List Genes: 
 #* GO Biological Process: protein modification process 
 #* Reactome: Regulation of PTEN stability and activity 
 #* WikiPathways: Lipid metabolism pathway
-[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Figures/Figure_downRegulated.png|alt=octocat]]
+: In assignmnet 3, these processes were also visisble, but I found that the system had many other components that are important as seen in the map highlighting the themes.  
 
-; Apply Normalization
-: For the normalization step I decided to use the TMM method, due to the researchers in the paper also using this method. 
+; WikiPathway for focused Pathway analysis
+: I wanted to further continue investigating the p53 transcription factor form assignmnet 2. I therefore decided to look the the genes that are regulated by this gene through WikiPathways. 
+: Here are the results: 
+[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A3/BCB420_Assignment3_Figures/Pluripotent%20stem%20cell%20differentiation%20pathway.png|alt=octocat]]
+
+[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A3/BCB420_Assignment3_Figures/p53%20transcriptional%20gene%20network.png|alt=octocat]]
 
 ; Interpret 
 : The upregulated genes were heavily associated to terms that were needed for protein translation.
