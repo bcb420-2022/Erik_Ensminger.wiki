@@ -1,0 +1,96 @@
+== Objective ==
+ 
+The third assignment in this course focuses on analysis of our gene data we found in assignmnet 2. Through pathway analysis, we aim to identify the major interactions in our data set, by using GSEA, and cytoscape with the EnrichmentMap application. 
+ 
+Started: 2022-04-1 <br />
+Completed: 2022-04-4 <br />
+Estimated time: 6 hr <br />
+Actual time: 10h <br />
+
+== Procedure ==
+
+; Background on my Assignment 1 and assignment 2 approaches 
+; Use Rank file for GSEA analysis
+; Create EnrichmentMap through Cytoscape
+; Interpret findings and use WikiPathway for focused Pathway analysis 
+
+== Results == 
+; Background on my Assignment 1 and assignment 2 approaches 
+: Asssignment 1 and 2 were used for the pre-processing the data. We started with raw count file, which we filtered, normalized, and tried to analyse any significant genes that were upregulated and their associated pathways. 
+: However, it was still difficult to interpret the data we generated in assignment as we did not have an overall view of the system. 
+: Assignment 3 was really used to analyze the final data sets we generated in assignment 3 through visual interpretation tools such as cytoscape. 
+: Instead of using the thresholded up and down regulated gene files we used the rank file, which included all the genes. 
+
+; Use Rank file for GSEA analysis
+: I downloaded the GSEA and the Geneset from the bader lab in R: [http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/ Bader Lab]
+<code> 
+gmt_url = "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"
+# list all the files on the server
+filenames = getURL(gmt_url)
+tc = textConnection(filenames)
+contents = readLines(tc)
+close(tc)
+# get the gmt that has all the pathways and does not include terms inferred
+# from electronic annotations(IEA) start with gmt file that has pathways only
+rx = gregexpr("(?<=<a href=\")(.*.GOBP_AllPathways_no_GO_iea.*.)(.gmt)(?=\">)", contents,
+              perl = TRUE)
+gmt_file = unlist(regmatches(contents, rx))
+dest_gmt_file <- file.path(getwd(), gmt_file)
+download.file(paste(gmt_url, gmt_file, sep = ""), destfile = dest_gmt_file)
+</code>
+
+: I then ran the analysis in the GSEA GUI with similaire parameters like the ones we used in the homework assignmnet. 
+
+
+; Create EnrichmentMap through Cytoscape 
+: I then downloaded Cytoscape, and the EnrichmentMap app. 
+: To create the Enrichment Map, I was simply able to upload the GSEA folder from the GSEA analysis. I used most the of the default parameters to first create the graph. 
+: I then found some of the major themes in the network. Here are the results: 
+[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Figures/Figure_upRegulated.png|alt=octocat]]
+
+
+
+# Upregulated Genes: 
+#* [https://biit.cs.ut.ee/gplink/l/T5UB36XlQk Link to the upregulated G:Profiler analysis]  
+#* [https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Data/GSE164692_upregulated_genes.txt Link to Upregulated gene list file] 
+#* GO Biological Process: Cytoplasmic Translation
+#* Reactome: Euakryotic Translation Elongation 
+#* WikiPathways: Cytoplasmic Ribosomal Proteins.
+[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Figures/Figure_upRegulated.png|alt=octocat]]
+
+# Downregulated genes: 
+#* [https://biit.cs.ut.ee/gplink/l/yZn9fN22TA Link to the downregulated G:Profiler analysis]  
+#* [https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Data/GSE164692_downregulated_genes.txt Link to downregulated gene list file] 
+#* GO Biological Process: endodermal cell differentiation 
+#* Reactome: Collagen biosynthesis and modifying enzymes 
+#* WikiPathways: Small cell lung cancer
+[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Figures/Figure_downRegulated.png|alt=octocat]]
+
+# Whole List Genes: 
+#* [https://biit.cs.ut.ee/gplink/l/djykc7XjQG  Link to the whole list gene G:Profiler analysis] 
+#* [https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Data/GSE164692_ranked_genelist.txt Link to whole gene list file]
+#* GO Biological Process: protein modification process 
+#* Reactome: Regulation of PTEN stability and activity 
+#* WikiPathways: Lipid metabolism pathway
+[[https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A2_Data_and_Figures/A2_Figures/Figure_downRegulated.png|alt=octocat]]
+
+; Apply Normalization
+: For the normalization step I decided to use the TMM method, due to the researchers in the paper also using this method. 
+
+; Interpret 
+: The upregulated genes were heavily associated to terms that were needed for protein translation.
+: Interestingly, downregulated genes of the data set were associated to endodermal cell differentiation. Since stem cells maintain their pluripotency and rarely differentitate into a specifiec cell-fate it made sense to see this term in the downregulated set. 
+
+
+== Conclusion ==  
+: Although the differential expression analysis did not produce any significant results, the Thresholded over-representation analysis was able to give me a better idea of the associated functions of the genes in the data set. 
+
+== Outlook == 
+: I can now focus on a3, which will look to further analyse the data set by doing pathway analysis. 
+
+== References == 
+Casciaro, F., Zia, S., Forcato, M., Zavatti, M., Beretti, F., Bertucci, E., Zattoni, A., Reschiglian, P., Alviano, F., Bonsi, L., Follo, M. Y., Demaria, M., Roda, B., & Maraldi, T. (2021). Unravelling Heterogeneity of Amplified Human Amniotic Fluid Stem Cells Sub-Populations. Cells, 10(1), 158. https://doi.org/10.3390/cells10010158
+
+Steipe, B., & Isserlin, R. (Edited). (2022). R-basics https://bcb420-2022.github.io/R_basics/
+
+Steipe, B., & Isserlin, R. (Edited). (2022). https://github.com/bcb420-2022/Bioinfo_Basics
