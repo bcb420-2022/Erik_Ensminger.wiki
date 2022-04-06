@@ -1,6 +1,10 @@
 == Objective ==
  
 The third assignment in this course focuses on analysis of our gene data we found in assignmnet 2. Through pathway analysis, we aim to identify the major interactions in our data set, by using GSEA, and cytoscape with the EnrichmentMap application. 
+
+Link to Assignment 3 HTML: https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A3/A3_ErikEnsminger.html
+
+Link to Assignment 3 Rmd: https://github.com/bcb420-2022/Erik_Ensminger/blob/main/A3/A3_ErikEnsminger.Rmd
  
 Started: 2022-04-1 <br />
 Completed: 2022-04-4 <br />
