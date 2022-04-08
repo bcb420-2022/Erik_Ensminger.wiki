@@ -30,28 +30,27 @@ The benefits of using the datasets from the Bader lab are that they are regularl
 
 == Results == 
 # Explain the reasons for using each of the above parameters.
-The rank file, which we also created in assignment 2, consists of a list of genes that are found in the samples. These genes, in this case pertaining to the mesenchymal and immuno, are ranked through statistical analysis and their differential expressions. Genes that highly active may then be ranked higher than genes that are not active in the data set. We can thereby compare the two types and determine any similairities or differences the two groups. The max geneset size of 200 and minimum size of 15, are set to make sure that we have enough gene sets present. For Gene set permutation I used the default value of 1000, as this can parameter is used for the correction of multiple hypotheses. 
+#* The rank file, which we also created in assignment 2, consists of a list of genes that are found in the samples. These genes, in this case pertaining to the mesenchymal and immuno, are ranked through statistical analysis and their differential expressions. Genes that highly active may then be ranked higher than genes that are not active in the data set. We can thereby compare the two types and determine any similairities or differences the two groups. The max geneset size of 200 and minimum size of 15, are set to make sure that we have enough gene sets present. For Gene set permutation I used the default value of 1000, as this can parameter is used for the correction of multiple hypotheses. 
 
 
+# What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: # What is its pvalue, ES, NES and FDR associated with it.
+#* For Mesenchymel = p-value = 0.00012. ES = 0.086. FDR = 0.022.
+# How many genes in its leading edge? 
+#* For Mesenchymel
+# What is the top gene associated with this geneset.
+#* For Mesenchymel
 # What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: 
+#* For Mesenchymel the pathway that was outputted by the algorith was HALLMARK EPITHELIAL MESENCHYMAL TRANSITION. 
+#* For Immuno the pathway that was outputted by the algorithm was HALLMARK INTERFERON ALPHA RESPONSE
 
-For Mesenchymel the pathway that was outputted by the algorith was HALLMARK EPITHELIAL MESENCHYMAL TRANSITION. p-value = 0.00012. ES = 0.086. FDR = 0.022. # of genes in leading-edge = 82. Top Gene = FBN1
+ # of genes in leading-edge = 82. Top Gene = FBN1
 
-For Immuno the pathway that was outputted by the algorithm was HALLMARK INTERFERON ALPHA RESPONSE. p-value = 0.0044. ES = -0.86. NES = -2.89. FDR = -2.99. # of genes in leading edge = 58. Top gene = GBP4. 
-
-## What is its pvalue, ES, NES and FDR associated with it.
-
-## How many genes in its leading edge? 
-
-## What is the top gene associated with this geneset.
-
-# What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: 
+#* . p-value = 0.0044. ES = -0.86. NES = -2.89. FDR = -2.99. # of genes in leading edge = 58. Top gene = GBP4. 
 
 
-## What is its pvalue, ES, NES and FDR associated with it.
-#*
-## How many genes in its leading edge? 
-## What is the top gene associated with this geneset.
+
+
+
 
 
 
