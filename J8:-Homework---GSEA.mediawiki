@@ -60,7 +60,7 @@ The benefits of using the datasets from the Bader lab are that they are regularl
 == Conclusion ==
 
 Since these two groups are associated with cancer, the two pathways that were outputted by the GSEA analyis makes sense. This not only verified that that I was able to run the analysis correctly, but also is interesting to see the functional differences of these two groups we compared for this homework. 
-It will be interesting to run the cytoscape anaylsis next to compare the two pathways more completely and also see the networks in full. 
+It will be interesting to run the cytoscape anaylsis next to compare the two pathways and networks in detail. 
 
 == Outlook == 
 
